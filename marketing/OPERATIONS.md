@@ -823,3 +823,45 @@ Later pre-upload26Nov397views/at submission398views,initial snapshot retained. R
 **PUBLICLY PUBLISHED**,verified27Nov2026 approximately18:51UTC/**19:51Europe/Brussels**. Exact video **7712925458752474390**: https://www.tiktok.com/@marketpulseelite_de/video/7712925458752474390 . Initial Content under review/Only me resolved normally to Studio **Everyone,Nov27,7:50PM**,initial0views/0likes/0comments. Exact page initially unable to play during processing; normal refresh after release verified correct account/title/full caption, **Promotional content**, **Creator labeled as AI-generated**,actual playback **00:01/00:41**. Public tab retained as result. No duplicate upload after processing state. Own cover uploaded/previewed/saved; Now/Everyone,high quality,comments/reuse on,no location,audience control off (general finance education). Your brand checked,third-party Branded content unchecked,AI checked. Content check lite **No issues found** before Post.
 
 Next new eligible creative **German** after confirmed EN,no extra post today or catch-up. No YouTube/Instagram work,Telegram workflow trigger/change,phone verification,display-name retry,paid generation/credits/purchase,new automation or account-plan changes. Display name marketpuls/prior rename warning retained. Existing ongoing daily series/schedule/activation/budget unchanged. No growth/revenue attribution inferred.
+
+
+## 28 November 2026 — DE TikTok — Steile Linie – großer Gewinn?
+
+Current OPERATIONS.md/LAUNCH_CALENDAR.md and MP01–MP10 catalogue read before selection. Latest confirmed EN27Nov **7712925458752474390** remained Everyone, so today's original German. Before production and again before upload, nine visible current public IDs checked; no28Nov/matching axis-scale or future scheduled row, upload selector empty/no draft-resume prompt. Historical proofs preserved. Profile **https://www.tiktok.com/@marketpulseelite_de** verified before upload, cover Save and immediately before Post. One upload/one Post. Initial content page still showed older rows; normal refresh found exact new ID **7713286734884228374**,Content under review/Only me,0/0/0. No duplicate upload after unclear response.
+
+New calendar day11 line-chart-scale lesson after catalogue check, distinct from start/source-risk/MP01/MP02. German beginners; concrete benefit: inspect numeric axis,time window and percentage instead of line steepness alone. Own fiktive100EUR→101EUR at Tag1/Tag2,same two data points/same width/time coordinates,linear y-ranges0–110 vs99–102. Both +1%; independent arithmetic asserted. Line-axis zoom can show details and is not inherently misleading; no rule that every chart must begin at zero. No real security/price/news/private holding,source chart copy,forecast or purchase advice. Fees/taxes/dividends excluded; stock-loss risk explicit. Persistent **FIKTIVE DATEN / KEINE KURSBELEGE**,same-data/time/no-live-price labels. Limited CTA after benefit,both free addresses without verified-clickability claim.
+
+Editorial curiosity/clarity/originality/free feasibility/fit2/2/2/2/2=10/10,judgment not demand/reach forecast. Three hooks/three titles/chosen A/A rationale in BRIEF: exact axis comparison resolves the question, no unsupported payoff. Nine-scene picture plan/narration/subtitles/rights/next-slot rule. Fresh28Nov German public metadata references: *Wie man die Chart Skalierung für verschiedene Märkte und Instrumente anpasst* https://www.youtube.com/watch?v=RA2eGTVDz5k ; *Das1x1 der Charttechnik–Grundbegriffe einfach erklärt* https://www.youtube.com/watch?v=uCS_2-K0OWM . Language/chart context only,first more technical/second broader; exact beginner-short/TikTok length/format/performance unknown. No video/thumbnail sighting,three-independent-example observed pattern,copying or virality forecast. New topic not a controlled audience A/B experiment.
+
+Primary sources freshly searched/read **28Nov2026**:
+- ONS Service Manual,*Chart details: Axes and gridlines*,undated: https://service-manual.ons.gov.uk/data-visualisation/guidance/axes-and-gridlines
+- ONS Digital,*Does the axis have to start at zero? (Part1–line charts)*,**27Jun2016**: https://digitalblog.ons.gov.uk/2016/06/27/does-the-axis-have-to-start-at-zero-part-1-line-charts/
+- SEC Investor.gov,*Stocks–FAQs*,undated: https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks
+ONS supports nuanced line-axis cropping/context,SEC supports stock-loss risk. Own simplified values/plot,no source screenshots/media copied. Illustrative days are not actual observation dates.
+
+Final **39.92s,1080×1920,H.264/AAC,25fps,48kHz**,nine chunk-synchronized burned-in subtitle cues. Local free Piper **de_DE-thorsten-high**,lengthscale1.08; model/config hashes independently verified against toolkit manifest. ORT_DISABLE_TELEMETRY=1 before ONNX/Piper/ASR,ONNX events/HF telemetry off. First visual export had tight explanation/chart spacing in2scenes; labels adjusted and full production/QA repeated. All nine final decoded midpoint frames and cover visually inspected,no clipping/overlap. Complete final decode/format assertions passed. Final AAC ASR recovered all numeric values/axes/+1%,same time,data,line-axis nonzero nuance,context,risk/CTA. Minor fiktiv/fettiv,Linienachse/Linie in Achse,Prüfe/Rüfe,Aktien/Aktin and inflection recognition errors documented. Machine intelligibility evidence,no human listening approval or premium equivalence claimed. Audio **−17.0LUFS/−1.4dBTP**,LRA3.9. Original text/native computed line charts/motion/cover,DejaVu; no external media/music,paid generation/credits/purchase or account-plan changes.
+Master **1,613,713bytes**,SHA256 `19dfd165c17c5499c227f1df01b4feb80b984952cfe7851b3eff86dac4c991c5`.
+
+Durable package **MarketPulse_Achse_DE_2026-11-28_Complete.zip**,Library ID `libfile_fde3_f-ca68dc69544081919beb5c5bbcda980a_d045e4cd0d248191a4a4759b90613215`,OpenAI file ID `file_000000005eac8212b945bb5bae75f057`,**3741716bytes**. Contains exact uploaded output/MarketPulse_Achse_DE.mp4,saved own output/MarketPulse_Achse_Cover.jpg,BRIEF/CAPTION/METRICS,script/renderer/QA,WAV/SRT/timing,requirements/toolkit setup/manifest/licenses,probe/audio/ASR/QA and nine decoded final frames. One archive identity for all contents,no invented separate asset IDs. Saved before submission; later final platform status below authoritative. Pruned scratch toolkit/template restored from existing durable assets.
+
+### Measurement snapshot —28Nov2026 approximately18:06UTC
+TikTok Studio @marketpulseelite_de,numeric account ID unavailable,short vertical finance education. Native **current cumulative lifetime Views/Likes/Comments**,approximate ages/Studio timezone unconfirmed.26Nov around47h;21Nov around7days. Missing exact historical48h/7d snapshots remain missing,never retrospectively reconstructed.
+
+|ID|Date|Approx age|Views|Likes|Comments|
+|---|---|---|---:|---:|---:|
+|7712925458752474390|27Nov|23h|102|0|0|
+|7712552704672926998|26Nov|47h|399|2|0|
+|7712175539523472662|25Nov|3d|83|0|0|
+|7711805083750583574|24Nov|4d|86|1|0|
+|7711438975960993046|23Nov|5d|65|0|0|
+|7710695115462954262|21Nov|7d|652|2|0|
+|7710319799548595478|20Nov|8d|403|2|0|
+|7709956432384462103|19Nov|9d|644|1|0|
+|7709586419173412118|18Nov|10d|87|0|0|
+
+Retention/completion/saves/profile visits/measured link clicks/verified attributable Telegram joins/revenue unknown,not zero. Unseen older IDs retain historical proofs,no invented new figures. No winner/causal attribution or additional measurement automation.
+
+### Final publication evidence
+**PUBLICLY PUBLISHED**,verified28Nov2026 approximately18:13UTC/**19:13Europe/Brussels**. Exact video **7713286734884228374**: https://www.tiktok.com/@marketpulseelite_de/video/7713286734884228374 . Initial unclear content listing/then Content under review/Only me resolved normally to Studio **Everyone,Nov28,7:12PM**,initial0views/0likes/0comments. Exact public page initially showed unable-to-play placeholder while loading,then loaded normally and verified correct account/title/full caption, **Promotional content**, **Creator labeled as AI-generated**,actual playback **00:05/00:40**. Live public tab retained. One upload/one Post,no resubmission. Own cover uploaded/previewed/saved after identity check; Now/Everyone,high quality,comments/reuse on,no location,audience control off (general financial education). Your brand checked,third-party Branded content unchecked,AI checked. Content check lite **No issues found** before Post.
+
+Next new eligible creative **English** after confirmed DE,not an extra post today/catch-up. No YouTube/Instagram work,Telegram workflow trigger/change,phone verification,display-name retry,paid generation/credits/purchase,new automation or account-plan changes. Display name remains marketpuls; prior rename account warning retained. Existing ongoing daily series/schedule/activation/budget unchanged. No growth/revenue attribution inferred.
