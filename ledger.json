@@ -521,6 +521,32 @@
           "message_id": 25
         }
       }
+    },
+    "2026-11-29": {
+      "topic": {
+        "id": "weight-drift",
+        "category": "risk",
+        "source": "https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset",
+        "de": {
+          "title": "Wie aus 60 Prozent fast 70 werden",
+          "body": "Ein fiktives Depot startet mit 60 Euro in Aktien und 40 Euro in Anleihen. Steigt nur der Aktienanteil auf 90 Euro, liegt sein Gewicht bei 90/130 oder rund 69 Prozent. Der Risikomix hat sich ohne einen einzigen Handel verschoben.",
+          "question": "Wie viel neues Geld müsste allein in Anleihen fließen, damit der Aktienanteil wieder 60 Prozent beträgt?"
+        },
+        "en": {
+          "title": "How 60% becomes almost 70%",
+          "body": "A model portfolio starts with €60 of stocks and €40 of bonds. If only the stocks rise to €90, their weight becomes 90/130, or about 69%. The portfolio mix changed without a single trade.",
+          "question": "How much new money would have to go into bonds alone to restore a 60% stock weight?"
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "52e2f1c18dab42d3b0b719aede4496e2"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
