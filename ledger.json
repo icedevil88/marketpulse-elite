@@ -548,6 +548,32 @@
           "status": "pending"
         }
       }
+    },
+    "2026-11-30": {
+      "topic": {
+        "id": "bond-coupon",
+        "category": "literacy",
+        "source": "https://www.finra.org/investors/insights/bond-yield-return",
+        "de": {
+          "title": "Warum ein 4-Prozent-Kupon mehr als 4 Prozent abwerfen kann",
+          "body": "Eine fiktive Anleihe mit 1.000 Euro Nennwert zahlt jährlich 40 Euro. Zum Kaufpreis von 950 Euro beträgt die laufende Verzinsung rund 4,21 Prozent. Für die Rendite bis zur Fälligkeit zählen zusätzlich der spätere Rückzahlungsbetrag und der Zeitpunkt der Zahlungen.",
+          "question": "Welche der beiden Renditeangaben siehst du im Datenblatt?"
+        },
+        "en": {
+          "title": "How a 4% coupon can produce a current yield above 4%",
+          "body": "A hypothetical bond with a €1,000 face value pays €40 a year. At a purchase price of €950, the current yield is about 4.21%. Yield to maturity also accounts for the redemption amount and the timing of payments.",
+          "question": "Which of these two yield measures appears on the factsheet?"
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "d458fc7471344015b2c9d3ccd53cc3e7"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
