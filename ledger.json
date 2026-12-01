@@ -577,6 +577,32 @@
           "message_id": 26
         }
       }
+    },
+    "2026-12-01": {
+      "topic": {
+        "id": "diluted-eps",
+        "category": "equity",
+        "source": "https://www.ifrs.org/issued-standards/list-of-standards/ias-33-earnings-per-share.html/",
+        "de": {
+          "title": "Woher kommt das zweite Ergebnis je Aktie?",
+          "body": "Ein IFRS-Abschluss kann neben dem unverwässerten ein niedrigeres verwässertes Ergebnis je Aktie ausweisen. Bei der verwässerten Rechnung können beispielsweise Wandelanleihen berücksichtigt werden. Suche in der Überleitung sowohl nach zusätzlichen Aktien als auch nach einer möglichen Anpassung des Gewinns.",
+          "question": "Welche Zahl würdest du bei einem Vergleich über mehrere Jahre konsistent verwenden?"
+        },
+        "en": {
+          "title": "Why is there a second earnings-per-share figure?",
+          "body": "An IFRS report can show diluted earnings per share below basic EPS. For example, diluted EPS may reflect convertible debt. In the reconciliation, look for both extra shares and a possible adjustment to the earnings figure.",
+          "question": "Which measure would you use consistently when comparing several years?"
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "e2e1ba8e9f54491f9e8f2123b1683909"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
