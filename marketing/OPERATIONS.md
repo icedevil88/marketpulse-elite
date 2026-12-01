@@ -944,3 +944,37 @@ Native Studio Posts table, verified handle@marketpulseelite_de, numeric accountI
 Next new creative **EN after confirmed DE** and fresh inventory, next normal slot; no catchup obligation. Existing ongoing cadence/activation/budget unchanged. No YouTube/Instagram/Telegram workflow action, phoneverification, privateaccount, paidgeneration, purchase/tariffchange, reinvestmentspend or newautomation. Displayname remains marketpuls, previous rename accountwarning retained; no speculative retry.
 
 **Publicly published and verified30Nov2026**: Studio changed to **Everyone,Nov30,7:14PM**,00:35. Public exact URL **https://www.tiktok.com/@marketpulseelite_de/video/7714029638955142422** opened; correct@marketpulseelite_de,title/fullcaption, **Promotional content**, **Creator labeled as AI-generated**, actual progressing playback **00:02/00:35** confirmed. Initial media placeholder resolved during normal loading, no resubmission. One confirmed public contribution. Initial0/0/0 not a48h/7day performance sample. Next new language EN.
+
+## 1 December 2026 — EN TikTok — Rejected—or Approved? Check the Date. (MP08)
+
+Read current OPERATIONS/LAUNCH_CALENDAR and MP01–MP10 catalogue. Latest confirmed **DE30Nov7714029638955142422**, still Everyone. Profile href positively identified **@marketpulseelite_de** before production/upload/coverSave/Post. Nine visible public IDs checked; noDec1/matching date-comparison/scheduled item in accessible table; empty upload selector/noresume prompt. Inventory and selector freshly rechecked immediately beforeupload. No matching begun brief; one new master/one upload/one Post, historical proofs retained.
+
+MP08 concrete beginner media-literacy lesson: distinguish2017Winklevoss proposal decision from2024other spotbitcoinlisting decisions by date AND product. Historicalexamples, not today's news, currentproductavailability, completechronology or sameapplicationreversal. Caption preserves2018review/disapprovalcontext. Approvalnotendorsement/safetyguarantee; bitcoinrisk, nobuysignal/privateholdings/liveprices. Own datedparaphrasecards, no fabricatedheadline screenshot. LimitedCTA afterbenefit, bothfreeTelegramaddresses, no verifiedclickability/attribution. MP05/start not repeated: concretecase replaces generalstartquestions. Editorialcuriosity/clarity/originality/freefeasibility/fit2/2/2/2/2=10/10 judgment, demandunknown. Threehooks/titles, selectedA/Aquestionpayoff, fullaudience/script/sceneplan/subtitle/rights/nextslot in savedbrief.
+Fresh1Dec English public reference metadata https://www.youtube.com/watch?v=GHJ_tC9DDEU (13Mar2017) and https://www.youtube.com/watch?v=IN9qpGCljXI; old product/rejectioncontext, not currentclaims. Exactshortformat/currentperformanceunknown; metadata notvideo/thumbsighting; fewerthan3matchedindependentexamples, noobservedpattern/winner/reachforecast. No paidvidIQ.
+Sources searched/opened1Dec2026: SEC10Mar2017 Release34-80206 https://www.sec.gov/rule-release/34-80206 and originalorder https://www.sec.gov/files/rules/sro/batsbzx/2017/34-80206.pdf ; SEC2018review finalconclusion https://www.sec.gov/files/rules/other/2018/34-83723.pdf ; SEC10Jan2024statement https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023 . Historicalscope only; providerURLsuffixdoesnotchangepublished2024date. Owntext/graphics, no copiedmedia.
+
+### Durable assets / QA
+**MarketPulse_Dates_EN_2026-12-01_Complete.zip**, Library **libfile_fde3_f-6843e9ae19608191a1cb55a1d0de3f82_d045e4cd0d248191a4a4759b90613215**, file **file_00000000c3688212be697b6c40321f2a**,version0,3,910,094bytes. Singleverifiedbundle includes exactmaster/owncover/voice/SRT/timings/script/render/QA/brief/caption/metrics/finaldecodedframes/ASR/audioQA/modelsourcehashlicenses/pinnedrequirements. No inventedseparateassetIDs.
+Master **output/MarketPulse_Dates_EN.mp4**, **40.64s**,1080×1920,H26425fps/AAC48kHz,1,732,135bytes, SHA256 **0d06ede8cae1ca3d2a18a9d05dfa260ea5825a5e9862a85ba2a67c73a37c99e3**. Firstnarration46.486s exceededlimit; shortenedtext and rerendered/recheckedbeforeupload. Finalfullffmpegdecodepassed;9finaldecodedmidpointframes/cover visuallyinspected, no overlap/clipping. Nineaudiochunk-timedcues, notwordalignment. Audio **−17.5LUFS /−1.5dBTP**. FinalAAC ASR recoveredbothdates/differentproposals/historicalnotnews/nonendorsement/nosafetyguarantee/context/product/laterdecision/risk/CTA. Winklevoss ASRphoneticWinclovas and Open/In variation; correctname in subtitles/cards. Automatedintelligibility/paceevidence, nothumanhearingapproval/premiumequivalence.
+LocalPiper **en_US-ljspeech-high lengthscale1.0**, model/config hashesverified; ORT_DISABLE_TELEMETRY=1 beforeallONNX/Piper/ASRstarts/imports, events/HFoff. Ownnativetypography/datedcards/subtlemotion, DejaVu/brandpalette, noexternalmusic/images. Paidcalls/credits/purchases0.
+
+### Upload proof
+DirectStudio1080Puploadcompleted; owncoveruploaded/previewed/saved afteridentitycheck. Now/Everyone/HD, Yourbrandchecked, foreignBrandedcontentunchecked, AIgeneratedchecked, audiencecontroloff/generalfinancialeducation, nolocation. Contentcheck **No issues found**. OnePost; new **7714404382757915926** initially Contentunderreview/Onlyme,0/0/0processingcounters. No resubmission; finalpublicproof below.
+
+### Measurements —1Dec approximately18:22UTC/19:22Brussels
+NativeStudioPoststable, verifiedhandle@marketpulseelite_de; numericaccountIDunavailable/tabletimezoneunconfirmed. Formatshortverticaleducation, currentcumulativelifetimeviews/likes/comments:
+|VideoID|Shownpublication|Views|Likes|Comments|
+|---|---|---:|---:|---:|
+|7714029638955142422|Nov30 7:14PM|92|1|0|
+|7713667977459125526|Nov29 7:51PM|278|1|0|
+|7713286734884228374|Nov28 7:12PM|205|1|0|
+|7712925458752474390|Nov27 7:50PM|104|0|0|
+|7712552704672926998|Nov26 7:43PM|399|2|0|
+|7712175539523472662|Nov25 7:19PM|83|0|0|
+|7711805083750583574|Nov24 7:22PM|86|1|0|
+|7711438975960993046|Nov23 7:41PM|65|0|0|
+|7710695115462954262|Nov21 7:35PM|652|2|0|
+29NovENnear48h/about2calendardays;24NovDEabout7days, exacthouragesuncertain. Contemporarylifetimesnapshotsnearwindows, nothistorical48h/7dayextracts. Missingoldersnapshotsremainmissing. Watchtime/completion/saves/shares/profilevisits/measurablelinkclicks/confirmedTelegramjoins/attributionunavailable, unknownnotzero. No crosslanguage/age/formatwinner, causalexperiment or revenueclaim. Revenuenotchecked, nonetavailabilityasserted; noextramonitoring.
+Nexteligible newcreative **DE after ENpublicconfirmation** andfreshinventory. Ongoingtask/cadence/activation/budgetunchanged, no newautomation/catchupobligation. NoYouTube/Instagram/Telegramworkflowactions/phoneverification/privateaccount/paidgeneration/purchase/tariffchange/reinvestmentspend. Displaymarketpuls/priorrenamewarningretained, nospeculativeretry.
+
+**Publicly published and verified1Dec2026**: Studio **Everyone,Dec1,7:29PM**,00:40. Public exactURL **https://www.tiktok.com/@marketpulseelite_de/video/7714404382757915926** opened; correct@marketpulseelite_de,title/fullcaption, **Promotional content**, **Creator labeled as AI-generated**, actualprogress **00:02/00:40** confirmed. Onepubliccontribution, notmerelysubmitted/planned. Initial0/0/0not48h/7dayperformance. NextnewlanguageDE.
