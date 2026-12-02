@@ -630,8 +630,9 @@
           "message_id": 30
         },
         "en": {
-          "status": "reserved",
-          "claim": "593df8e53951453cb5e6633b26843519"
+          "status": "sent",
+          "claim": "593df8e53951453cb5e6633b26843519",
+          "message_id": 28
         }
       }
     }
