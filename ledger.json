@@ -606,6 +606,32 @@
           "message_id": 27
         }
       }
+    },
+    "2026-12-02": {
+      "topic": {
+        "id": "book-market",
+        "category": "valuation",
+        "source": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/background/valintro.htm",
+        "de": {
+          "title": "Was bedeutet ein Kurs-Buchwert-Verhältnis von zwei?",
+          "body": "Für ein vereinfachtes Unternehmen mit nur Stammaktien beträgt der Börsenwert 80 Mio. Euro. In der Bilanz stehen 40 Mio. Euro Eigenkapital der Stammaktionäre. Das ergibt ein Kurs-Buchwert-Verhältnis von 2. Um die Zahl zu deuten, untersuche, welche Erträge das Unternehmen mit diesem Kapital erwirtschaftet.",
+          "question": "Welche Annahme über die künftige Rentabilität müsstest du für einen Vergleich prüfen?"
+        },
+        "en": {
+          "title": "What does a price-to-book ratio of two tell you?",
+          "body": "A simplified company with only common shares has an €80m market cap and €40m of common book equity. Its price-to-book ratio is 2. To interpret that figure, investigate the earnings the company generates on its capital.",
+          "question": "What assumption about future profitability would you need to examine for a comparison?"
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "5cbdb01f937241b697abe42d653f82cb"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
