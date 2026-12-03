@@ -635,6 +635,32 @@
           "message_id": 28
         }
       }
+    },
+    "2026-12-03": {
+      "topic": {
+        "id": "stablecoin-redemption",
+        "category": "crypto",
+        "source": "https://ethereum.org/stablecoins/",
+        "de": {
+          "title": "Was stützt den Zielkurs eines Stablecoins?",
+          "body": "Ein Token mit einem Zielwert von einem US-Dollar kann sich auf Reserven stützen. Prüfe, welche Vermögenswerte die Reserve bilden, wer Token einlösen darf und unter welchen Bedingungen das möglich ist. Der angezeigte Börsenkurs beantwortet keine dieser Fragen.",
+          "question": "Welche dieser Angaben lässt sich direkt aus den veröffentlichten Bedingungen belegen?"
+        },
+        "en": {
+          "title": "What supports a stablecoin’s target price?",
+          "body": "A token targeting one US dollar may rely on reserves. Check which assets make up the reserves, who can redeem the token and on what terms. The quoted market price alone cannot answer those questions.",
+          "question": "Which of these points can you verify directly in the published terms?"
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "101b3c010d2a4b999e952a77d7fc91cb"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
