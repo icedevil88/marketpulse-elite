@@ -659,7 +659,8 @@
           "message_id": 31
         },
         "en": {
-          "status": "pending"
+          "status": "reserved",
+          "claim": "87c48a2659bb4c23ae2ce123ec7bbd97"
         }
       }
     }
