@@ -664,6 +664,32 @@
           "message_id": 29
         }
       }
+    },
+    "2026-12-04": {
+      "topic": {
+        "id": "overlap",
+        "category": "risk",
+        "source": "https://www.finra.org/investors/insights/concentration-risk",
+        "de": {
+          "title": "Die gleiche Aktie in zwei Fonds entdecken",
+          "body": "Je die Hälfte eines fiktiven Depots steckt in Fonds A und B. Dieselbe Aktie hat in A ein Gewicht von 8 Prozent und in B von 2 Prozent. Durchgerechnet entfallen 5 Prozent des Depots auf diese Aktie (0,5 × 8 Prozent plus 0,5 × 2 Prozent).",
+          "question": "Haben die beiden Bestandslisten denselben Stichtag?"
+        },
+        "en": {
+          "title": "Spot the same stock in two funds",
+          "body": "A model portfolio is split equally between funds A and B. The same stock makes up 8% of A and 2% of B. Its combined weight is 5% of the portfolio (0.5 × 8% plus 0.5 × 2%).",
+          "question": "Are the two holdings lists from the same date?"
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "989e7d475fb64173a0b78865cf4e1d2c"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
