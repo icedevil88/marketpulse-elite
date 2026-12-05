@@ -693,6 +693,32 @@
           "message_id": 30
         }
       }
+    },
+    "2026-12-05": {
+      "topic": {
+        "id": "filing-trail",
+        "category": "literacy",
+        "source": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read",
+        "de": {
+          "title": "Eine Schlagzeile bis zur Quelle verfolgen",
+          "body": "Eine Meldung berichtet von 20 Prozent mehr Jahresumsatz. Öffne bei einem US-Berichterstatter das passende Form 10-K und suche die Umsatzzeile im geprüften Abschluss. Notiere Geschäftsjahr, Vorjahreswert, Währung und Einheit. Rechne die Veränderung aus, bevor du die Schlagzeile übernimmst.",
+          "question": "Welchen Unterschied würde es machen, wenn sich die Meldung nur auf ein Segment bezöge?"
+        },
+        "en": {
+          "title": "Trace a headline back to a filing",
+          "body": "Imagine a headline saying annual sales rose 20%. For a US issuer that files Form 10-K, find the sales line in its audited statements. Note the fiscal year, prior-year figure, currency and units. Recalculate the change before quoting the headline.",
+          "question": "How would your conclusion change if the headline referred to just one segment?"
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "184ac06480db411a85973e7b9fde3930"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
