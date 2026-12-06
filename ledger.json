@@ -745,7 +745,8 @@
           "claim": "074075d865b14c499518ade7643c0d6f"
         },
         "en": {
-          "status": "pending"
+          "status": "reserved",
+          "claim": "fbf30e41629d4432804f89f233f69ebd"
         }
       }
     }
