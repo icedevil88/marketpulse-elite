@@ -722,6 +722,32 @@
           "message_id": 31
         }
       }
+    },
+    "2026-12-06": {
+      "topic": {
+        "id": "adjusted-profit",
+        "category": "equity",
+        "source": "https://www.sec.gov/rules-regulations/staff-guidance/corporation-finance-interpretations/non-gaap-financial-measures",
+        "de": {
+          "title": "Was wurde beim bereinigten Gewinn herausgerechnet?",
+          "body": "Ein fiktiver US-Emittent meldet 9 Mio. Dollar operativen Gewinn nach GAAP und 14 Mio. Dollar auf bereinigter Basis. Suche die Überleitungsrechnung. Ordne die 5 Mio. Dollar Differenz konkreten Posten zu und prüfe in älteren Berichten, wie oft dieselbe Art von Aufwand bereits bereinigt wurde.",
+          "question": "Welcher Posten erklärt den größten Teil der Differenz?"
+        },
+        "en": {
+          "title": "What was removed from adjusted profit?",
+          "body": "A fictional US issuer reports $9m of GAAP operating profit and $14m on an adjusted basis. Find the reconciliation. Match the $5m gap to specific items, then check earlier reports for how often similar expenses were adjusted away.",
+          "question": "Which item accounts for the largest part of the difference?"
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "074075d865b14c499518ade7643c0d6f"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
