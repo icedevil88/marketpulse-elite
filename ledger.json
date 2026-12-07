@@ -750,6 +750,32 @@
           "message_id": 32
         }
       }
+    },
+    "2026-12-07": {
+      "topic": {
+        "id": "cash-flow-claim",
+        "category": "valuation",
+        "source": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/background/valintro.htm",
+        "de": {
+          "title": "Wessen Zahlungsstrom bewertest du?",
+          "body": "Ein Bewertungsmodell setzt bei Zahlungen an alle Kapitalgeber an. Dazu passt ein Diskontsatz für das gesamte finanzierende Kapital. Ein Modell für Zahlungen allein an Eigenkapitalgeber verwendet die Eigenkapitalkosten. Vermischt man die beiden Ansätze, lässt sich das Ergebnis nicht sauber zuordnen.",
+          "question": "Beschrifte in einem Modell die Cashflow-Zeile und den Diskontsatz mit dem jeweiligen Anspruchsinhaber."
+        },
+        "en": {
+          "title": "Whose cash flow are you valuing?",
+          "body": "A model can start with cash flows available to all providers of capital. Those flows belong with a discount rate for the overall financing mix. A model using cash flows available only to equity holders uses the cost of equity. Mixing the approaches muddles the result.",
+          "question": "Label the cash-flow line and the discount rate in a model with the claimholders each belongs to."
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "ab476a1b776747909947aa1a8b117300"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
