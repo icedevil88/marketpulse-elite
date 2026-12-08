@@ -803,7 +803,8 @@
           "message_id": 35
         },
         "en": {
-          "status": "pending"
+          "status": "reserved",
+          "claim": "a13fd49c67bd4f2eb1fac61e77a615c9"
         }
       }
     }
