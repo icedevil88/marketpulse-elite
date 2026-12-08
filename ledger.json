@@ -779,6 +779,32 @@
           "message_id": 33
         }
       }
+    },
+    "2026-12-08": {
+      "topic": {
+        "id": "bridge-trust",
+        "category": "crypto",
+        "source": "https://ethereum.org/developers/docs/bridges/",
+        "de": {
+          "title": "Was passiert mit einem Token auf einer Bridge?",
+          "body": "Bei einem möglichen Brückenmodell wird ein Token auf der Ausgangskette gesperrt. Auf der Zielkette entsteht eine entsprechende Repräsentation. Für die Rückgabe ist entscheidend, unter welchen Bedingungen die gesperrten Token wieder freigegeben werden.",
+          "question": "Skizziere für ein dokumentiertes Beispiel, wer die Freigabe prüft und was bei einem Ausfall passiert."
+        },
+        "en": {
+          "title": "What happens to a token on a bridge?",
+          "body": "In one bridge design, a token is locked on the source chain and a representation is issued on the destination chain. To understand redemption, find out what conditions must be met to unlock the original tokens.",
+          "question": "For a documented example, sketch who verifies the unlock and what happens if that mechanism fails."
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "e03da5240dee4f95b3a591957fefe796"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
