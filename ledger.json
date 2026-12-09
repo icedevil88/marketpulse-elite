@@ -808,6 +808,32 @@
           "message_id": 34
         }
       }
+    },
+    "2026-12-09": {
+      "topic": {
+        "id": "time-horizon",
+        "category": "risk",
+        "source": "https://www.investor.gov/additional-resources/general-resources/publications-research/info-sheets/beginners-guide-asset",
+        "de": {
+          "title": "Das gleiche Depot, zwei Zahlungstermine",
+          "body": "Vergleiche eine fest vereinbarte Zahlung in sechs Monaten mit einer geplanten Ausgabe in fünfzehn Jahren. Ein Kursverlust unmittelbar vor der ersten Zahlung lässt wenig Zeit, einen Verkauf zu verschieben. Der Termin ist damit ein eigener Teil der Risikoanalyse.",
+          "question": "Welche deiner Annahmen würde sich ändern, wenn der frühere Termin um zwei Jahre verschiebbar wäre?"
+        },
+        "en": {
+          "title": "One portfolio, two spending dates",
+          "body": "Compare a payment due in six months with an expense planned for fifteen years from now. A market fall just before the first payment leaves little time to postpone selling. The payment date itself belongs in the risk assessment.",
+          "question": "Which assumption would change if the earlier payment could be postponed by two years?"
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "80462ecd41c34ffbbf05808c2558dc6f"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
