@@ -837,6 +837,32 @@
           "message_id": 35
         }
       }
+    },
+    "2026-12-11": {
+      "topic": {
+        "id": "total-return",
+        "category": "literacy",
+        "source": "https://www.finra.org/investors/investing/investing-basics/evaluating-performance",
+        "de": {
+          "title": "Kursverlauf und Gesamtertrag auseinanderhalten",
+          "body": "Eine fiktive Aktie kostet anfangs 50 Euro, zahlt während des Jahres 2 Euro Dividende und steht am Ende bei 49 Euro. Ohne Wiederanlage, Gebühren und Steuern beträgt der Gesamtertrag (49 + 2 − 50) / 50 = 2 Prozent. Allein der Kurs ist um 2 Prozent gefallen.",
+          "question": "Berücksichtigt die Vergleichskurve in deiner Grafik ausgeschüttete Dividenden?"
+        },
+        "en": {
+          "title": "Separate price change from total return",
+          "body": "A hypothetical share starts at €50, pays a €2 dividend during the year and ends at €49. Excluding reinvestment, fees and taxes, total return is (49 + 2 − 50) / 50 = 2%. The share price alone fell 2%.",
+          "question": "Does the comparison series in your chart include dividends paid out?"
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "b6e44287ff3b42a8a689135535e1b5e4"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
