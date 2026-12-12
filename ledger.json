@@ -914,8 +914,9 @@
       },
       "delivery": {
         "de": {
-          "status": "reserved",
-          "claim": "021104ba0d2340bfbf94f19d07e34da1"
+          "status": "sent",
+          "claim": "021104ba0d2340bfbf94f19d07e34da1",
+          "message_id": 39
         },
         "en": {
           "status": "pending"
