@@ -866,6 +866,32 @@
           "message_id": 36
         }
       }
+    },
+    "2026-12-12": {
+      "topic": {
+        "id": "working-capital",
+        "category": "equity",
+        "source": "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements",
+        "de": {
+          "title": "Wie viel steckt im kurzfristigen Geschäft?",
+          "body": "Bei einem Beispielunternehmen stehen 90.000 Euro Umlaufvermögen und 65.000 Euro kurzfristige Verbindlichkeiten in der Bilanz. Das Working Capital beträgt 25.000 Euro. Ein Teil davon kann in Vorräten stecken, die erst verkauft und bezahlt werden müssen.",
+          "question": "Welche Position würdest du genauer ansehen, wenn nächste Woche eine Rechnung fällig wird?"
+        },
+        "en": {
+          "title": "How much is tied up in short-term operations?",
+          "body": "A model business reports €90,000 of current assets and €65,000 of current liabilities. Its working capital is €25,000. Some of that may be tied up in stock that still has to be sold and paid for.",
+          "question": "Which line would you examine more closely if a bill were due next week?"
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "131b7f272b874f9f8ed4a6239461ff0f"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
