@@ -895,6 +895,32 @@
           "message_id": 37
         }
       }
+    },
+    "2026-12-13": {
+      "topic": {
+        "id": "market-cap",
+        "category": "valuation",
+        "source": "https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization",
+        "de": {
+          "title": "Welche Firma ist an der Börse größer?",
+          "body": "Firma A hat im Rechenbeispiel 10 Mio. Aktien zu je 8 Euro. Firma B hat 1 Mio. Aktien zu je 60 Euro. Aus Kurs mal ausstehenden Aktien ergeben sich 80 Mio. Euro für A und 60 Mio. Euro für B. Der niedrigere Stückpreis gehört hier zur größeren Marktkapitalisierung.",
+          "question": "Welche zweite Zahl brauchst du also, wenn dir jemand nur einen Aktienkurs nennt?"
+        },
+        "en": {
+          "title": "Which company is larger by market value?",
+          "body": "In this example, company A has 10m shares at €8 each. Company B has 1m shares at €60 each. Price times shares outstanding gives €80m for A and €60m for B. The lower share price belongs to the larger company by market cap.",
+          "question": "What second figure do you need when someone quotes only the share price?"
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "021104ba0d2340bfbf94f19d07e34da1"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
