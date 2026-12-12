@@ -890,7 +890,8 @@
           "message_id": 38
         },
         "en": {
-          "status": "pending"
+          "status": "reserved",
+          "claim": "17e212927509416198e86755a10ca6ba"
         }
       }
     }
