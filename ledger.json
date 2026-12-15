@@ -924,6 +924,32 @@
           "message_id": 38
         }
       }
+    },
+    "2026-12-15": {
+      "topic": {
+        "id": "token-allowance",
+        "category": "crypto",
+        "source": "https://ethereum.org/guides/how-to-revoke-token-access",
+        "de": {
+          "title": "Was bleibt nach dem Trennen einer Wallet bestehen?",
+          "body": "Eine ERC-20-Freigabe erlaubt einer angegebenen Adresse, Token bis zur freigegebenen Menge zu übertragen. Das Trennen der Wallet von der Website hebt diese Onchain-Freigabe allein nicht auf. Eine Ausgabenfreigabe hat also einen eigenen Empfänger und eine eigene Höhe.",
+          "question": "Welche Adresse und welchen Betrag würdest du in einer bestehenden Freigabe nachlesen?"
+        },
+        "en": {
+          "title": "What remains after a wallet disconnects?",
+          "body": "An ERC-20 allowance lets a specified address transfer tokens up to the approved amount. Disconnecting a wallet from a website alone does not revoke that onchain allowance. A spending approval has its own spender and amount.",
+          "question": "Which address and amount would you look up in an existing approval?"
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "d137c98e50774c8b9f78bf89996513e0"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
