@@ -977,8 +977,9 @@
           "message_id": 41
         },
         "en": {
-          "status": "reserved",
-          "claim": "0fd8ebb13cf7404989cff2984dd632f0"
+          "status": "sent",
+          "claim": "0fd8ebb13cf7404989cff2984dd632f0",
+          "message_id": 40
         }
       }
     }
