@@ -982,6 +982,32 @@
           "message_id": 40
         }
       }
+    },
+    "2026-12-17": {
+      "topic": {
+        "id": "annualised",
+        "category": "literacy",
+        "source": "https://www.finra.org/investors/investing/investing-basics/evaluating-performance",
+        "de": {
+          "title": "Zwei Jahre auf eine Jahresrate umrechnen",
+          "body": "Ohne Ein- oder Auszahlungen wächst ein Beispielbetrag in zwei Jahren von 100 auf 121 Euro. Die Gesamtrendite ist 21 Prozent. Die gleichmäßige Jahresrate, die zum selben Endwert führt, beträgt 10 Prozent (100 × 1,10 × 1,10 = 121).",
+          "question": "Warum würde eine Rechnung mit 21 geteilt durch zwei ein anderes Ergebnis liefern?"
+        },
+        "en": {
+          "title": "Convert a two-year return to an annual rate",
+          "body": "With no deposits or withdrawals, a model balance grows from €100 to €121 in two years. Total return is 21%. The constant annual rate that produces the same ending value is 10% (100 × 1.10 × 1.10 = 121).",
+          "question": "Why would dividing 21 by two give a different result?"
+        }
+      },
+      "delivery": {
+        "de": {
+          "status": "reserved",
+          "claim": "ccba6baf126142ecbc90d4a77de9533f"
+        },
+        "en": {
+          "status": "pending"
+        }
+      }
     }
   }
 }
