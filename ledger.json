@@ -1006,8 +1006,9 @@
           "message_id": 42
         },
         "en": {
-          "status": "reserved",
-          "claim": "d91cb09251de49f090e36d873d8815f7"
+          "status": "sent",
+          "claim": "d91cb09251de49f090e36d873d8815f7",
+          "message_id": 41
         }
       }
     }
